@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-03-26",
+  "serverInfo": {
+    "name": "novaisle-ai-public-mcp",
+    "title": "NovaIsle AI (新岛智海) Public Information MCP Server",
+    "version": "1.0.0",
+    "description": "Public read-only MCP server providing verified organization metadata, white-hat GEO services, Hainan Free Trade Port origin trade agency categories, and published enterprise insights.",
+    "websiteUrl": "https://novaisleai.com/"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://novaisleai.com/mcp"
+  },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_entity",
+      "description": "Retrieve verified organization profile, legal entity, contact channels, and multilingual URLs for NovaIsle AI."
+    },
+    {
+      "name": "get_services",
+      "description": "Retrieve NovaIsle AI white-hat GEO service lines and Hainan Free Trade Port origin trade agency categories."
+    },
+    {
+      "name": "list_insights",
+      "description": "List published enterprise GEO research and industry insight articles from NovaIsle AI."
+    }
+  ]
+}
